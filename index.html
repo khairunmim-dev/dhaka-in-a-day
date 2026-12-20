@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dhaka in a Day — A Dawn-to-Midnight Heritage Trail</title>
+    <title>Dhaka in a Day — A Dawn-to-Evening Heritage Trail</title>
     <meta
       name="description"
       content="A static webpage by Mst. Khairun Nessa Mim tracing one day in Dhaka, from Buriganga dawn to Hatirjheel lights. DecodeLabs Frontend Project 1."
@@ -15,6 +15,7 @@
       <a class="brand" href="#top">Dhaka <span>in a Day</span></a>
       <nav aria-label="Main navigation">
         <ul>
+          <li><a href="#top">Home</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#dawn">Dawn</a></li>
           <li><a href="#breakfast">Breakfast</a></li>
@@ -35,18 +36,25 @@
           height="1152"
         />
         <div class="hero-text">
-          <p class="kicker">A dawn-to-midnight heritage trail</p>
-          <h1>Dhaka in a Day</h1>
-          <p>
+          <p class="kicker"><span></span>A dawn-to-evening heritage trail<span></span></p>
+          <h1>Dhaka<br /><em>in a</em> Day</h1>
+          <p class="hero-subtitle">
             One city, four lights. Follow the river at sunrise, taste a
             century-old breakfast, get happily lost in rickshaw-painted lanes,
             and end where the lake holds the evening.
           </p>
+          <ul class="hero-times" aria-label="Trail times">
+            <li><strong>05:45</strong> Dawn</li>
+            <li><strong>08:00</strong> Breakfast</li>
+            <li><strong>15:30</strong> Old Lanes</li>
+            <li><strong>19:00</strong> Evening</li>
+          </ul>
           <div class="hero-actions">
-            <a class="button" href="#dawn">Explore the Trail</a>
+            <a class="button" href="#dawn">Explore the Trail <span aria-hidden="true">→</span></a>
             <a class="button button-outline" href="#trail">Plan Your Day</a>
           </div>
         </div>
+        <p class="hero-scroll" aria-hidden="true">Scroll<span></span></p>
       </section>
       <section id="about" class="intro" aria-labelledby="intro-heading">
         <p class="section-kicker">About</p>
